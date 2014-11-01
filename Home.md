@@ -10,8 +10,8 @@ Every edition of Iris 2D has its own manual and there can be some differences in
 * API Documentation
 
 > * [In the Mass](https://github.com/yuwenhuisama/Iris-2D-Project/wiki/API-Documentation---In-the-Mass-(for-Amethyst-))
-> * Object APIs
-> * Module APIs
+> * Object APIs **(under translation)**
+> * Module APIs **(under translation)**
 
 ***
 
