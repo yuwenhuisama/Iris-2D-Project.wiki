@@ -16,6 +16,8 @@ Every edition of Iris 2D has its own manual and there can be some differences in
 ***
 
 ### 2. Iris 2D API Reference Manual for **Biscuit**
+
+* [Update Log](https://github.com/yuwenhuisama/Iris-2D-Project/wiki/Update-Log(for-Biscuit))
 * Introducition
 * Use of Library Edition of Iris 2D
 * API Documentation
